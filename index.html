@@ -1,114 +1,96 @@
 <!doctype html>
 <html lang="he" dir="rtl">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f4f0e8">
-  <meta name="description" content="כלום בע״מ — החברה המובילה בתחום שום דבר.">
-  <title>כלום בע״מ | האתר הרשמי של שום דבר</title>
-  <style>
-    :root{--paper:#f4f0e8;--ink:#171717;--red:#e53927;--line:#c9c2b7}
-    *{box-sizing:border-box}
-    html{scroll-behavior:smooth}
-    body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
-    .wrap{width:min(1080px,calc(100% - 40px));margin:auto}
-    header{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:2px solid var(--ink)}
-    .brand{font-weight:900;font-size:20px;letter-spacing:-1px}
-    .stamp{font-size:11px;font-weight:800;border:1px solid var(--ink);padding:8px 11px;transform:rotate(-3deg)}
-    main{padding:76px 0 60px}
-    .eyebrow{font-size:12px;font-weight:800;letter-spacing:2px;color:var(--red)}
-    h1{font-size:clamp(48px,10vw,112px);line-height:.98;letter-spacing:-.075em;margin:22px 0;max-width:900px}
-    h1 span{color:var(--red)}
-    .intro{font-size:clamp(18px,2.5vw,25px);line-height:1.5;max-width:620px}
-    .actions{display:flex;gap:12px;flex-wrap:wrap;margin:32px 0 66px}
-    button,.linkbtn{font:inherit;font-weight:800;border:2px solid var(--ink);padding:15px 21px;background:var(--ink);color:white;cursor:pointer;text-decoration:none;transition:.15s}
-    button:hover,.linkbtn:hover{background:var(--red);border-color:var(--red);transform:translateY(-2px)}
-    .secondary{background:transparent;color:var(--ink)}
-    .stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);margin-bottom:70px}
-    .stat{padding:24px 18px;border-left:1px solid var(--line)}
-    .stat:last-child{border-left:0}
-    .number{font-size:clamp(36px,6vw,64px);font-weight:900;letter-spacing:-4px}
-    .stat p{margin:7px 0 0;font-size:13px;color:#5d5851}
-    section{padding:30px 0 48px;border-bottom:1px solid var(--line)}
-    h2{font-size:clamp(28px,5vw,48px);letter-spacing:-2px;margin:0 0 22px}
-    .services{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-    .service{border:1px solid var(--ink);padding:22px;min-height:120px}
-    .service b{display:block;font-size:19px;margin-bottom:9px}
-    .service p{margin:0;color:#5d5851;line-height:1.5}
-    .notice{margin:55px 0 10px;background:var(--red);color:white;padding:28px;display:flex;justify-content:space-between;align-items:center;gap:20px}
-    .notice strong{font-size:clamp(24px,4vw,38px)}
-    footer{padding:25px 0 35px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:12px;color:#625d55}
-    #message{font-weight:800;color:var(--red);min-height:24px;margin-top:-48px;margin-bottom:34px}
-    @media(max-width:650px){
-      .wrap{width:min(100% - 28px,1080px)}
-      header{height:64px}
-      main{padding:54px 0 38px}
-      h1{font-size:clamp(48px,15vw,76px)}
-      .stats{grid-template-columns:1fr}
-      .stat{border-left:0;border-bottom:1px solid var(--line);padding:17px 10px}
-      .stat:last-child{border-bottom:0}
-      .number{font-size:42px}
-      .services{grid-template-columns:1fr}
-      .service{min-height:auto}
-      .notice{align-items:flex-start;flex-direction:column;padding:22px}
-      footer{flex-direction:column}
-      button,.linkbtn{width:100%;text-align:center}
-      .actions{gap:9px;margin-bottom:60px}
-    }
-  </style>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>כלום בע״מ | גרסת מובייל</title>
+<style>
+:root{--ink:#171717;--paper:#f4f0e8;--hot:#ff4e35;--blue:#c8dcff;--line:#171717}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 5vw;border-bottom:2px solid var(--ink);font-weight:900}
+.logo{font-size:21px;letter-spacing:-1px}.logo span{color:var(--hot)}nav{display:flex;gap:20px;font-size:13px}nav a{color:inherit;text-decoration:none}
+.hero{min-height:80vh;padding:9vh 8vw 7vh;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden}
+.kicker{font-size:12px;font-weight:900;letter-spacing:2px;text-transform:uppercase}
+h1{font-size:clamp(65px,14vw,180px);line-height:.83;letter-spacing:-.09em;margin:30px 0;max-width:1000px}
+h1 em{font-style:normal;color:var(--hot)}
+.lead{font-size:clamp(18px,2.5vw,28px);max-width:570px;line-height:1.4}
+.stamp{position:absolute;left:9%;bottom:12%;width:130px;height:130px;border:3px solid var(--hot);border-radius:50%;display:grid;place-items:center;text-align:center;color:var(--hot);font-weight:900;transform:rotate(13deg);font-size:18px}
+.button{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:white;padding:16px 22px;border:0;font-weight:900;font-size:15px;text-decoration:none;cursor:pointer;margin-top:24px;width:max-content}
+.button:hover{background:var(--hot)}.section{padding:80px 8vw;border-top:2px solid var(--ink)}
+.section h2{font-size:clamp(38px,7vw,86px);letter-spacing:-.06em;line-height:.95;margin:12px 0 36px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.tile{background:white;border:2px solid var(--ink);padding:24px;min-height:200px;display:flex;flex-direction:column;justify-content:space-between}
+.tile b{font-size:23px}.tile p{line-height:1.5;color:#555;margin-bottom:0}
+.counter{background:var(--blue);border:2px solid var(--ink);padding:35px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.count{font-size:clamp(42px,8vw,90px);font-weight:900;letter-spacing:-.07em;font-variant-numeric:tabular-nums}
+#nothing{min-height:130px;font-size:clamp(24px,4vw,42px);font-weight:900;display:flex;align-items:center}
+footer{padding:30px 8vw;background:var(--ink);color:white;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.small{font-size:12px;color:#bbb}
+@media(max-width:700px){nav{gap:10px}nav a:nth-child(2){display:none}.grid{grid-template-columns:1fr}.stamp{width:90px;height:90px;font-size:13px;left:6%;bottom:5%}.hero{min-height:78vh;padding-bottom:160px}.section{padding:60px 6vw}}
+
+/* התאמות מובייל ייעודיות */
+@media(max-width:700px){
+  body{font-size:16px}
+  header{padding:14px 5vw;gap:8px;flex-wrap:wrap}
+  .logo{font-size:19px} header>div:last-child{font-size:11px}
+  nav{width:100%;justify-content:space-between;order:3;padding-top:8px;border-top:1px solid #ddd}
+  nav a{font-size:12px}
+  .hero{min-height:calc(100svh - 85px);padding:9vh 6vw 150px}
+  h1{font-size:clamp(60px,17vw,100px);margin:24px 0}
+  .lead{font-size:19px}
+  .stamp{bottom:24px;left:6%;width:82px;height:82px;font-size:12px;border-width:2px}
+  .button{width:100%;justify-content:center;padding:17px 14px}
+  .section{padding:56px 6vw}
+  .section h2{font-size:clamp(42px,12vw,65px);margin-bottom:26px}
+  .grid{grid-template-columns:1fr;gap:10px}
+  .tile{min-height:145px;padding:20px}
+  .counter{padding:22px;display:block}
+  .counter>div+div{margin-top:24px;padding-top:18px;border-top:1px solid #171717}
+  .count{font-size:clamp(48px,14vw,76px)}
+  #nothing{min-height:110px;font-size:27px}
+  footer{padding:26px 6vw;display:block;line-height:1.8}
+  footer>div+div{margin-top:18px;padding-top:14px;border-top:1px solid #555}
+}
+@media(min-width:701px){body{max-width:100%}}
+</style>
 </head>
 <body>
-  <div class="wrap">
-    <header>
-      <div class="brand">כלום בע״מ<span style="color:var(--red)">.</span></div>
-      <div class="stamp">מאז שום דבר</div>
-    </header>
-    <main>
-      <div class="eyebrow">החברה המובילה בתחום חוסר העשייה</div>
-      <h1>יש לך זמן.<br><span>אין לך מה לעשות.</span></h1>
-      <p class="intro">ברוכים הבאים לכלום בע״מ. אנחנו עובדים מסביב לשעון כדי לוודא ששום דבר לא יקרה. כי אם כבר לעשות משהו, אז עדיף שלא.</p>
-      <div class="actions">
-        <button id="nothing">לחץ כדי לא לעשות כלום</button>
-        <a class="linkbtn secondary" href="#about">לגלות שום דבר</a>
-      </div>
-      <div id="message" aria-live="polite"></div>
-      <div class="stats">
-        <div class="stat"><div class="number" data-count="0">0</div><p>פרויקטים שהושלמו</p></div>
-        <div class="stat"><div class="number" data-count="0">0</div><p>לקוחות מרוצים</p></div>
-        <div class="stat"><div class="number" data-count="0">0%</div><p>יעילות מוכחת</p></div>
-      </div>
-      <section id="about">
-        <div class="eyebrow">קצת עלינו</div>
-        <h2>לא עושים. לא מתאמצים. לא מתנצלים.</h2>
-        <p class="intro">כלום בע״מ הוקמה מתוך חזון ברור: ליצור מקום שבו שום דבר הוא לא רק אפשרות, אלא דרך חיים. מאז ועד היום אנחנו ממשיכים לא לעשות היסטוריה.</p>
-      </section>
-      <section>
-        <div class="eyebrow">מה אנחנו מציעים?</div>
-        <h2>שירותים שלא תקבלו.</h2>
-        <div class="services">
-          <article class="service"><b>ייעוץ בחוסר מעש</b><p>נשב איתכם ולא נגיע לשום מסקנה. בתשלום סמלי של כלום.</p></article>
-          <article class="service"><b>ניהול פרויקטים</b><p>נדאג שהפרויקט יישאר בדיוק איפה שהשארתם אותו.</p></article>
-          <article class="service"><b>פתרונות לא קיימים</b><p>יש בעיה? אין לנו פתרון. לפחות אנחנו עקביים.</p></article>
-          <article class="service"><b>שירות לקוחות</b><p>השארתם הודעה? מעולה. לא נחזור אליכם.</p></article>
-        </div>
-      </section>
-      <div class="notice">
-        <strong>יש שאלות? גם לנו אין תשובות.</strong>
-        <span>זמינים תמיד. עושים כלום.</span>
-      </div>
-    </main>
-    <footer>
-      <span>© 2026 כל הזכויות שמורות לאף אחד.</span>
-      <span>נוצר בעזרת AI · בלי שום מטרה, אבל עם הרבה השקעה.</span>
-    </footer>
-  </div>
-  <script>
-    const messages = ["כל הכבוד. לא קרה כלום.","הפעולה בוצעה בהצלחה. כלומר, לא בוצעה.","בדקנו. עדיין שום דבר.","המערכת עסוקה בלא לעשות כלום."];
-    let clicks = 0;
-    document.getElementById("nothing").addEventListener("click", () => {
-      clicks++;
-      document.getElementById("message").textContent = messages[(clicks - 1) % messages.length];
-    });
-  </script>
-</body>
-</html>
+<header><div class="logo">כלום<span>®</span> בע״מ</div><nav><a href="#about">על כלום</a><a href="#services">השירותים שלנו</a><a href="#proof">הוכחות</a></nav><div>מאז שום דבר</div></header>
+<main>
+<section class="hero">
+<div class="kicker">החברה המובילה בישראל בתחום האפס עשייה</div>
+<h1>יש לך זמן.<br>אין לך <em>מה</em><br>לעשות.</h1>
+<p class="lead">בדיוק בשביל זה אנחנו כאן. לא נעזור לך, לא נשנה כלום, ולא נגרום לשום דבר לקרות. זאת ההבטחה שלנו.</p>
+<a class="button" href="#services">גלו את חוסר השירותים שלנו ↙</a>
+<div class="stamp">100%<br>לא עשינו<br>כלום</div>
+</section>
+<section class="section" id="about">
+<div class="kicker">מי אנחנו, ולמה בכלל שאלתם</div><h2>עסוקים בלא<br>להיות עסוקים.</h2>
+<p class="lead">כלום בע״מ הוקמה מתוך חזון ברור: להשאיר את המצב בדיוק כפי שהוא. בזמן שחברות אחרות מתקדמות, אנחנו נשארים במקום. בעקביות מרשימה.</p>
+</section>
+<section class="section" id="services">
+<div class="kicker">הפורטפוליו שלנו</div><h2>השירותים<br>שלא תקבלו.</h2>
+<div class="grid">
+<div class="tile"><b>ייעוץ בנושא כלום</b><p>נקשיב לבעיה שלך ואז לא נציע שום פתרון. 0 דקות עבודה.</p></div>
+<div class="tile"><b>ניהול פרויקטים</b><p>נפתח מסמך, נבהה בו, ונסגור אותו בלי לשמור.</p></div>
+<div class="tile"><b>חדשנות ללא תוצאות</b><p>רעיון מהפכני: לעשות פחות. בעצם, לא לעשות.</p></div>
+</div>
+</section>
+<section class="section" id="proof">
+<div class="kicker">נתונים שנבדקו על ידי אף אחד</div><h2>המספרים<br>מדברים. לא אנחנו.</h2>
+<div class="counter"><div><div class="kicker">שניות שבזבזנו ביחד על כלום</div><div class="count" id="seconds">000000</div></div><div><div class="kicker">הישגים</div><div class="count">0</div></div></div>
+</section>
+<section class="section">
+<div class="kicker">הפעולה הכי חשובה באתר</div><h2>לחץ כדי<br>לא לעשות כלום.</h2>
+<div id="nothing">הכפתור מחכה. כמונו.</div>
+<button class="button" id="doNothing">אל תלחץ כאן</button>
+<p class="small" id="response">אין צורך למהר. גם ככה לא יקרה כלום.</p>
+</section>
+</main>
+<footer><div><b>כלום® בע״מ</b><br><span class="small">לא עושים. לא מתאמצים. לא מתנצלים.</span></div><div class="small">© 2026 כל הזכויות שמורות לאף אחד.<br>נבנה בלי שום מטרה.<br>נוצר בעזרת AI.</div></footer>
+<script>
+const start=Date.now(),seconds=document.getElementById('seconds');
+setInterval(()=>{seconds.textContent=String(Math.floor((Date.now()-start)/1000)).padStart(6,'0')},1000);
+const replies=["כל הכבוד. לא קרה כלום.","השרת קיבל את הבקשה והתעלם ממנה בהצלחה.","בדקנו. עדיין אין שום דבר.","הפעולה הושלמה ללא פעולה.","תודה שפנית לכלום בע״מ. לא נחזור אליך.","התקדמות: 0%. יציבות: 100%.","הכפתור נלחץ. המציאות לא התרשמה."];
+document.getElementById('doNothing').addEventListener('click',()=>{document.getElementById('nothing').textContent=replies[Math.floor(Math.random()*replies.length)];document.getElementById('response').textContent="הפנייה שלך טופלה באפס מאמץ."});
+</script>
+</body></html>
