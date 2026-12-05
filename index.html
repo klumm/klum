@@ -92,5 +92,33 @@ const start=Date.now(),seconds=document.getElementById('seconds');
 setInterval(()=>{seconds.textContent=String(Math.floor((Date.now()-start)/1000)).padStart(6,'0')},1000);
 const replies=["כל הכבוד. לא קרה כלום.","השרת קיבל את הבקשה והתעלם ממנה בהצלחה.","בדקנו. עדיין אין שום דבר.","הפעולה הושלמה ללא פעולה.","תודה שפנית לכלום בע״מ. לא נחזור אליך.","התקדמות: 0%. יציבות: 100%.","הכפתור נלחץ. המציאות לא התרשמה."];
 document.getElementById('doNothing').addEventListener('click',()=>{document.getElementById('nothing').textContent=replies[Math.floor(Math.random()*replies.length)];document.getElementById('response').textContent="הפנייה שלך טופלה באפס מאמץ."});
+
+/* Easter eggs סודיים: תוספות JavaScript בלבד, ללא שינוי בעיצוב */
+const secretMessages=[
+  "מצאת ביצת פסחא. עכשיו גם זה לא משנה כלום.",
+  "ברכות! פתחת את הסוד הכי חסר תועלת באתר.",
+  "כלום בע״מ מאשרת: יש לך יותר מדי זמן פנוי.",
+  "הסוד נחשף. התוצאה: אפס תוצאות."
+];
+function revealSecret(message){
+  document.getElementById('nothing').textContent=message||secretMessages[Math.floor(Math.random()*secretMessages.length)];
+  document.getElementById('response').textContent="מצאת Easter Egg סודי. אל תספר לאף אחד. בעצם, אין לנו בעיה.";
+}
+let logoClicks=0,stampClicks=0,typed='';
+document.querySelector('.logo').addEventListener('click',()=>{
+  logoClicks++;
+  if(logoClicks===7){revealSecret("7 לחיצות על הלוגו. הישג: כלום מוחלט.");logoClicks=0;}
+});
+document.querySelector('.stamp').addEventListener('click',()=>{
+  stampClicks++;
+  if(stampClicks===10){revealSecret("לחצת על החותמת 10 פעמים. קיבלת תעודת לא-עשייה.");stampClicks=0;}
+});
+document.addEventListener('keydown',(event)=>{
+  if(event.key.length===1){
+    typed=(typed+event.key.toLowerCase()).slice(-4);
+    if(typed==='klum'){revealSecret("קוד סודי התקבל: KLUM. לא נפתח שום דבר.");typed='';}
+  }
+});
+
 </script>
 </body></html>
