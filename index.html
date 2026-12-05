@@ -105,6 +105,31 @@ function revealSecret(message){
   document.getElementById('response').textContent="מצאת Easter Egg סודי. אל תספר לאף אחד. בעצם, אין לנו בעיה.";
 }
 let logoClicks=0,stampClicks=0,typed='';
+let footerClicks=0, nothingClicks=0, counterClicks=0, navClicks=0;
+document.querySelector('footer b').addEventListener('click',()=>{
+  footerClicks++;
+  if(footerClicks===5){revealSecret("מצאת את הסוד שבתחתית האתר. גם שם אין כלום.");footerClicks=0;}
+});
+document.getElementById('nothing').addEventListener('click',()=>{
+  nothingClicks++;
+  if(nothingClicks===3) revealSecret("לחצת על הטקסט שלוש פעמים. הטקסט מבקש שתפסיק.");
+});
+document.querySelector('.count').addEventListener('click',()=>{
+  counterClicks++;
+  if(counterClicks===4) revealSecret("המספרים מסתירים סוד: 0 נשאר 0."); 
+});
+document.querySelectorAll('nav a').forEach(link=>link.addEventListener('click',()=>{
+  navClicks++;
+  if(navClicks===3){revealSecret("סיור מודרך באתר הסתיים. לא ראית כלום.");navClicks=0;}
+}));
+let idleTimer;
+function idleSecret(){
+  clearTimeout(idleTimer);
+  idleTimer=setTimeout(()=>revealSecret("אתה עדיין כאן? גם אנחנו. כלומר, הקוד."),60000);
+}
+['mousemove','keydown','click','scroll','touchstart'].forEach(event=>document.addEventListener(event,idleSecret,{passive:true}));
+idleSecret();
+
 document.querySelector('.logo').addEventListener('click',()=>{
   logoClicks++;
   if(logoClicks===7){revealSecret("7 לחיצות על הלוגו. הישג: כלום מוחלט.");logoClicks=0;}
